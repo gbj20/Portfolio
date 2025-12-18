@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Food Delivery Application",
+    "desc": "A real-time food delivery app built using Flutter, Dart, Figma, and Android Studio. Sponsored by Yuva Baker's.",
+    "image": "application",
+    "category": "AppDevelopment",
+    "links": {
+      "view": "https://play.google.com/store/apps/details?id=com.abkbeats.yuvabakers"
+    }
+  },
+  {
+    "name": "Grocery Management System",
+    "desc": "A DBMS project to manage grocery inventory with CRUD operations. Built with Python, HTML, CSS, and JavaScript.",
+    "image": "Grocery",
+    "category": "DBMS",
+    "links": {
+      "view": "https://github.com/gbj20/Grocery_Management_System",
+      "code": "https://github.com/gbj20/Grocery_Management_System"
+    }
+  },
+  {
+    "name": "Google Play Store EDA",
+    "desc": "An exploratory data analysis project on Google Play Store dataset to analyze ratings, installations, reviews, and app types.",
+    "image": "EDA",
+    "category": "EDA",
+    "links": {
+      "view": "https://github.com/gbj20/GoogleEDA/blob/main/Google_EDA1.ipynb",
+      "code": "https://github.com/gbj20/GoogleEDA"
+    }
+  },
+  {
+    "name": "Finance Tracker",
+    "desc": "Track-Manage-Save. Stay in control of your money with smart tracking of expenses, debts, and savings — all in one place.. Built using HTML, CSS, JavaScript and Node.js for backend and SQLite with encrypted login.",
+    "image": "salary",
+    "category": "Salary_Module",
+    "links": {
+      "view": "https://github.com/gbj20/Finance-Tracker-",
+      "code": "https://github.com/gbj20/Finance-Tracker-"
+    }
+  },
+
+  {
+    "name": "AI Module for Education",
+    "desc": "An AI-powered module for answering education-related queries. Built using Flask, HTML, CSS, and SQLite with encrypted login.",
+    "image": "bg",
+    "category": "AI-Module",
+    "links": {
+      "view": "https://github.com/gbj20/AI-Module",
+      "code": "https://github.com/gbj20/AI-Module"
+    }
+  }
+]
